@@ -1,0 +1,13 @@
+# InfoCollector Dependencies
+
+# Core (required)
+requests>=2.28.0
+
+# DNS modules (optional)
+dnspython>=2.3.0
+
+# WHOIS module (optional)
+python-whois>=0.8.0
+
+# HTTP handling
+urllib3>=2.0.0
