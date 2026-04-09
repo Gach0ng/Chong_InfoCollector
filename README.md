@@ -230,4 +230,4 @@ Contributions welcome! Please:
 ---
 
 **Version**: 1.0.0  
-**Author**: AI Assistant (Claude)
+**Author**: Chong
