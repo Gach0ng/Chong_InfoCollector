@@ -1,6 +1,6 @@
 # InfoCollector
 
-> A modular, extensible OSINT (Open Source Intelligence) information gathering tool.
+> A modular, extensible information gathering tool.
 
 [![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
