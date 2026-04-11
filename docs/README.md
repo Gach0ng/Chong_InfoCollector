@@ -1,30 +1,54 @@
-# Additional Documentation
+# Documentation
 
-This directory contains extended documentation for the InfoCollector project.
+Extended documentation for InfoCollector.
 
-## Files
+## Available Documents
 
 | Document | Description |
 |----------|-------------|
-| [USAGE_EXAMPLES.md](USAGE_EXAMPLES.md) | Practical usage scenarios and examples |
-| [OUTPUT_FORMATS.md](OUTPUT_FORMATS.md) | Detailed output format specifications |
-| [NEW_FEATURES.md](NEW_FEATURES.md) | Description of new modules added |
-| [SECURITY_EXPERT_ANALYSIS.md](SECURITY_EXPERT_ANALYSIS.md) | Expert analysis of potential features |
-| [IMPLEMENTATION_ROADMAP.md](IMPLEMENTATION_ROADMAP.md) | Future development roadmap |
+| [MODULES.md](MODULES.md) | Complete module documentation with examples |
+| [USAGE_EXAMPLES.md](USAGE_EXAMPLES.md) | Practical usage scenarios |
+| [OUTPUT_FORMATS.md](OUTPUT_FORMATS.md) | Output format specifications |
 
-## Quick Reference
+## Quick Start
 
-For basic usage, see the main [README.md](../README.md).
+For installation and basic usage, see the main [README.md](../README.md).
 
-### Common Commands
+## Module Overview
+
+The tool includes 13 information gathering modules:
+
+**Core Modules** (no extra dependencies):
+- `ipinfo` - IP geolocation
+- `portscan` - Port scanning
+- `httpheader` - HTTP header analysis
+- `sslcert` - SSL certificate details
+- `asn` - ASN lookup
+- `ipreputation` - IP reputation check
+- `certtransparency` - Certificate transparency logs
+- `threatintel` - Threat intelligence
+
+**Optional Modules** (require additional packages):
+- `whois` - Domain registration info
+- `dns` - DNS record queries
+- `subdomain` - Subdomain enumeration
+- `reversedns` - Reverse DNS lookup
+- `ipprofile` - Comprehensive IP analysis
+
+## Common Commands
 
 ```bash
-# IP lookup
+# List modules
+python collector.py -l
+
+# Single module
 python collector.py -t 8.8.8.8 -m ipinfo
 
-# Domain analysis  
+# Multiple modules
 python collector.py -t example.com -m ipinfo portscan sslcert
 
-# Full scan with export
-python collector.py -t target.com -m all -v -o report.json
+# All modules with JSON export
+python collector.py -t example.com -m all -o report.json
 ```
+
+For detailed documentation, see [MODULES.md](MODULES.md).
